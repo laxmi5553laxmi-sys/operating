@@ -1,0 +1,9 @@
+.env 
+*.pyc
+__pycache__/
+*.pdf
+*.png 
+token.json
+credentials.json
+*.json
+drive auth.py
